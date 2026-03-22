@@ -1,0 +1,68 @@
+1. Functional Requirements (What your system should do)
+
+These are the features your project supports:
+
+🛍️ Product Management
+Add new product
+Store product details (id, name, price, quantity)
+👤 Customer Management
+Add customer
+Store customer details (id, name, contact)
+📦 Order Management
+Place order
+Link customer with product
+Store order details
+📋 View Orders
+Display all orders
+Show product + customer info
+🖥️ Menu System
+User selects options:
+1. Add Product  
+2. Add Customer  
+3. Place Order  
+4. View Orders  
+5. Exit  
+✅ 2. Non-Functional Requirements
+
+These define system quality:
+
+Simple and user-friendly interface
+Fast execution (console-based)
+Organized code structure (MVC-like)
+Error handling (invalid input)
+✅ 3. Technical Requirements
+💻 Programming Language
+Python (you are using Python 3.x)
+🗄️ Database
+MySQL (based on your db_config.py)
+🔌 Libraries / Modules
+mysql.connector (for database connection)
+Built-in Python modules
+📁 Project Structure
+ecommerce_system/
+│
+├── config/        → Database connection
+├── models/        → Data handling
+├── services/      → Business logic
+├── main.py        → Entry point
+✅ 4. Hardware Requirements
+Computer/Laptop
+Minimum 4GB RAM
+Internet (optional for setup)
+✅ 5. Software Requirements
+Python 3.x
+VS Code (or any IDE)
+MySQL Server
+MySQL Workbench (optional)
+✅ 6. Input & Output
+🔹 Input:
+User choices (menu)
+Product details
+Customer details
+🔹 Output:
+Confirmation messages
+Order details display
+✅ 7. Constraints (Limitations)
+Console-based (no GUI)
+No authentication (login system)
+Basic database operations only
